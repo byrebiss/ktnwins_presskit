@@ -10,3 +10,12 @@ photo/*.jpeg
 photo/*.webp
 photo/*.heic
 /*.mp3
+# исходники видео (на сайте — веб-версии из video/web) и WAV-мастера треков (на сайте — mp3)
+video/*.MOV
+video/*.mov
+tracks/*.wav
+tracks/*.WAV
+# оригиналы миксов (на сайте — версии 128 kbps из mixs/)
+mixs/_src/
+# сырые mp4 (на сайте — video/web)
+video/*.mp4

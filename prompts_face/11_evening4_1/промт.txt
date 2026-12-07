@@ -1,0 +1,18 @@
+=== ЗАПОЛНИ (по-английски или по-русски) ===
+CHANGE TO ORANGE: the top panel of the DJ mixer → orange #F2561D
+BACKGROUND: keep original
+LOGO: add logo as a black print on the mixer panel
+============================================
+
+Edit IMAGE 1 (real iPhone photo of the artist) with minimal changes. IMAGE 2 = style reference for the orange element. IMAGE 3 = brand reference (colors, branding, overall look). IMAGE 4 (if attached) = the KTN logo.
+
+KEEP EXACTLY AS IN IMAGE 1: her face and identity, facial features, head turn and tilt, gaze, expression, makeup, hair, body, pose, hands, clothing style and cut, skin, composition, framing, camera angle, lens perspective. Do not redraw the person, do not beautify features, do not change the face shape, do not add or remove anything that is not listed above.
+
+THE ONLY ALLOWED CHANGES:
+1. Orange element — recolor/replace only the object named in CHANGE TO ORANGE with brand orange #F2561D (vivid signal orange, saturated red-orange like a traffic cone, not brown, not neon, not pink), with real material texture, correct folds, reflections and shadows, matching the styling of IMAGE 2. If it says "DO NOT CHANGE COLORS", change no object colors at all.
+2. Background — only if BACKGROUND says to replace it; otherwise keep the original background, just color-graded.
+3. Logo — only if LOGO says to add it: place the logo from IMAGE 4 exactly as provided (do not redraw, do not change letterforms, no extra strokes) in the named place, with a realistic application method (print, embroidery, sticker, engraving or emboss) that follows surface perspective and lighting. Black #151413 on orange or white, #F3EFE7 or silver on orange. If LOGO says "no logo", add no logo, text or brand marks anywhere.
+4. Color grading to match IMAGE 3: bright high-key daylight look, true-to-life warm colors, clean whites #FFFFFF, warm off-white #F3EFE7, ink black #151413, silver #C9CBCC, warm natural skin. No dark grading, no muddy shadows, no vignette, no heavy filter.
+5. Skin — light "powder" retouch: even out tone, soften shine and redness, keep pores and natural skin texture, keep freckles, moles and tattoos. No plastic skin, no smoothing blur, no face reshaping.
+
+Result must look like the same untouched iPhone photo: natural sharpness, real light, same resolution feel, no AI-glossy look. OUTPUT SIZE: 1080x1440 px, vertical 3:4 portrait (not square, not 9:16). If IMAGE 1 has a different ratio, extend or crop the edges naturally without stretching or cropping her head. Use exactly this 1080x1440 3:4 output size for this image and for every following image in this chat session, even if later messages do not repeat it.

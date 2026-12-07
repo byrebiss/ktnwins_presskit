@@ -8,9 +8,9 @@
 <link rel="icon" href="assets/logo/ktn.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500&family=Nothing+You+Could+Do&family=Bad+Script&family=Oswald:wght@700&family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=1945">
-<link rel="stylesheet" href="css/logo.css?v=1945">
-<link rel="stylesheet" href="css/site.css?v=1945">
+<link rel="stylesheet" href="css/style.css?v=0712b">
+<link rel="stylesheet" href="css/logo.css?v=0712b">
+<link rel="stylesheet" href="css/site.css?v=0712b">
 </head>
 <body class="locked">
 
@@ -62,8 +62,8 @@
   <nav class="top" id="nav">
     <span class="mark logo-mask" aria-label="KTNWINS"></span>
     <ul id="navList">
-      <li><button data-open="bio">Био</button></li><li><button data-open="music">Миксы</button></li><li><button data-open="video">Видео</button></li>
-      <li><button data-open="photos">Фото</button></li><li><button data-open="dates">Даты</button></li><li><button data-open="rider">Райдер</button></li><li><button data-open="booking">Букинг</button></li>
+      <li><button data-open="bio">Био</button></li><li><button data-open="music">Музыка</button></li><li><button data-open="video">Видео</button></li>
+      <li><button data-open="photos">Фото</button></li><li><button data-open="rider">Райдер</button></li><li><button data-open="booking">Букинг</button></li>
     </ul>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList">меню</button>
   </nav>
@@ -76,18 +76,17 @@
     <img class="earbuds" src="assets/earbuds.png" alt="">
     <div class="items">
       <div class="it-wrap w-vhs" data-depth="1.6"><div class="float"><button class="item" data-open="video"><img class="ph" src="img/items/vhs.png" alt="" onerror="this.remove()"><span class="peek">видео с сетов <b>→</b></span><span class="lbl"><small>03 / video</small>видео</span></button></div></div>
-      <div class="it-wrap w-mp3" data-depth="1.9"><div class="float"><button class="item" data-open="music"><img class="ph" src="img/items/mp3.png" alt="" onerror="this.remove()"><span class="mini-scr" id="miniScr"><span class="cyc" id="miniCyc"></span><span class="list" id="plList"></span></span><span class="hot h-c" data-act="play"></span><span class="hot h-l" data-act="prev"></span><span class="hot h-r" data-act="next"></span><span class="hot h-u" data-act="up"></span><span class="hot h-d" data-act="down"></span><span class="peek">5 сетов · плеер <b>→</b></span><span class="lbl"><small>02 / music</small>миксы</span></button></div></div>
+      <div class="it-wrap w-mp3" data-depth="1.9"><div class="float"><button class="item" data-open="music"><img class="ph" src="img/items/mp3.png" alt="" onerror="this.remove()"><span class="mini-scr" id="miniScr"><span class="cyc" id="miniCyc"></span><span class="list" id="plList"></span></span><span class="hot h-c" data-act="play"></span><span class="hot h-l" data-act="prev"></span><span class="hot h-r" data-act="next"></span><span class="hot h-u" data-act="up"></span><span class="hot h-d" data-act="down"></span><span class="peek">миксы и треки <b>→</b></span><span class="lbl"><small>02 / music</small>музыка</span></button></div></div>
       <div class="it-wrap w-pend" data-depth="1.3"><div class="float"><button class="item d-pend" data-open="bio"><img class="ph" src="img/items/pendant.png" alt="" onerror="this.remove()"><span class="peek">кто такая ktnwins <b>→</b></span><span class="lbl"><small>01 / bio</small>кто она</span></button></div></div>
-      <div class="it-wrap w-poster" data-depth="1.1"><div class="float"><button class="item" data-open="photos"><img class="ph" src="img/items/poster.png" alt="" onerror="this.remove()"><span class="peek">24 фото · полароиды <b>→</b></span><span class="lbl"><small>04 / photos</small>фото</span></button></div></div>
-      <div class="it-wrap w-tix" data-depth=".8"><div class="float"><button class="item d-ticket" data-open="dates"><span class="t1">KTNWINS</span><span class="t2"></span><img class="ph" src="img/items/tickets.png" alt="" onerror="this.remove()"><span class="peek">ближайшие даты <b>→</b></span><span class="lbl"><small>05 / dates</small>где играет</span></button></div></div>
-      <div class="it-wrap w-phones" data-depth="1.5"><div class="float"><button class="item" data-open="rider"><img class="ph" src="img/items/headphones.png" alt="" onerror="this.remove()"><span class="peek">техрайдер <b>→</b></span><span class="lbl"><small>06 / rider</small>райдер</span></button></div></div>
-      <div class="it-wrap w-phone" data-depth=".7"><div class="float"><button class="item d-phone" data-open="booking"><img class="ph" src="img/items/phone.png" alt="" onerror="this.remove()"><span class="peek">букинг и контакты <b>→</b></span><span class="lbl"><small>07 / booking</small>позвать</span></button></div></div>
+      <div class="it-wrap w-poster" data-depth="1.1"><div class="float"><button class="item" data-open="photos"><img class="ph" src="img/items/poster.png" alt="" onerror="this.remove()"><span class="peek">фото · полароиды <b>→</b></span><span class="lbl"><small>04 / photos</small>фото</span></button></div></div>
+      <div class="it-wrap w-phones" data-depth="1.5"><div class="float"><button class="item" data-open="rider"><img class="ph" src="img/items/headphones.png" alt="" onerror="this.remove()"><span class="peek">техрайдер <b>→</b></span><span class="lbl"><small>05 / rider</small>райдер</span></button></div></div>
+      <div class="it-wrap w-phone" data-depth=".7"><div class="float"><button class="item d-phone" data-open="booking"><img class="ph" src="img/items/phone.png" alt="" onerror="this.remove()"><span class="peek">букинг и контакты <b>→</b></span><span class="lbl"><small>06 / booking</small>позвать</span></button></div></div>
     </div>
     </div>
     <div class="hero-title">
       <div class="k">KTNWINS</div>
-      <div class="sub"><span>DJ · Moscow</span><span>Techno / Tribal</span><span>Est. 2019</span></div>
-      <div class="scr">same energy, different place ♡</div>
+      <div class="sub"><span>DJ | MUSIC PRODUCER</span><span>Moscow</span><span>Est. 2019</span></div>
+      <div class="scr">BEYOND GENRES. BEYOND EXPECTATIONS.</div>
     </div>
     <div class="sign" aria-hidden="true"><i></i></div>
     <div class="marquee"><div>
@@ -98,35 +97,61 @@
 
     <section class="panel p-bio" data-panel="bio" aria-label="Кто она">
       <div class="mbody"><div class="bio">
-        <div class="bio-photo"><img id="bioImg" alt="KTNWINS"><span class="cap">good music, better people</span><span class="stamp">'26 10 31</span></div>
+        <div class="bio-side"><div class="bio-photo"><img id="bioImg" src="photo/web/bio_pic.jpg" alt="KTNWINS"><span class="cap">good music, better people</span><span class="stamp">'26 10 31</span></div></div>
         <div class="bio-text">
-          <div class="eyebrow"><span><b>01</b> — Bio</span><span>Даша Катана</span></div>
+          <div class="eyebrow"><span><b>01</b> — БИОГРАФИЯ</span><span>Даша Катана</span></div>
           <h2>A HIGHER<br><span class="o">STATE</span></h2>
-          <p>KTNWINS — московский диджей. Техно, трайбл и всё, что лежит дальше жанров: плотный грув, гипнотичные петли и живая перкуссия. Сеты строит как путешествие — от первого трека до момента, когда танцпол дышит в одном ритме.</p>
-          <p>Играет в клубах, на open-air и закрытых событиях. Девиз — «same energy, different place»: одна энергия, где бы ни стоял пульт.</p>
-          <div class="genres"><span>Techno</span><span>Tribal</span><span>Hypnotic</span><span>Electronic</span><span>and beyond</span></div>
+          <p>KTNWINS — диджей и музыкальный продюсер с более чем пятилетним опытом выступлений и экспериментальным подходом к электронной музыке.</p>
+          <p>Её музыкальная идентичность строится на свободном взаимодействии жанров, ритмов и музыкальных культур. House, Tech House, Indie Dance, Amapiano, Afro House, UK Garage и Drum &amp; Bass формируют широкий музыкальный спектр, в рамках которого KTNWINS развивает собственный узнаваемый почерк.</p>
+          <p>Её DJ-сеты отличаются нестандартной селекцией, вниманием к деталям и постоянным поиском неожиданных музыкальных сочетаний. Важное место в её подходе занимают редкие музыкальные находки, unreleased-треки и продуманное развитие музыкальной динамики.</p>
+          <p>Параллельно с DJ-карьерой KTNWINS развивает собственное продюсерское направление. В её дискографии — совместный релиз «Casablanca» с ARRE, а также авторские композиции «How Do We Feel» и «Make Me Feel». В процессе еще много музыкальных изданий.</p>
+          <p>За время карьеры KTNWINS сотрудничала с различными брендами и музыкальными проектами.</p>
+          <p>В основе её творческой идентичности — узнаваемый авторский почерк, который проявляется не только в музыкальном звучании, но и в текстах, концепциях и общей художественной эстетике.</p>
+          <p>Главная цель KTNWINS — не следовать установленным музыкальным границам, а исследовать новые формы звучания и формировать собственную артистическую идентичность.</p>
+          <div class="eyebrow" style="margin-top:22px"><span>МУЗЫКАЛЬНЫЕ НАПРАВЛЕНИЯ</span></div>
+          <div class="genres"><span>House</span><span>Tech House</span><span>Indie Dance</span><span>Amapiano</span><span>Afro House</span><span>UK Garage</span><span>Drum &amp; Bass</span></div>
           <div class="stats"><div><b data-count="2019" data-from="1990">2019</b><span>на сцене с</span></div><div><b data-count="120" data-suf="+">120+</b><span>сетов</span></div><div><b data-count="14">14</b><span>городов</span></div></div>
+          <div class="eyebrow" style="margin-top:22px"><span>ДИСКОГРАФИЯ</span></div>
+          <p>• Casablanca — ARRE, KTNWINS<br>• How Do We Feel — KTNWINS<br>• Make Me Feel — KTNWINS</p>
+          <div class="eyebrow" style="margin-top:22px"><span>ИЗБРАННЫЕ ВЫСТУПЛЕНИЯ</span></div>
+          <p><b>OPERA FESTIVAL — OLYMPI</b><br>Москва, Arbat 21, 2024<br>Выступление в рамках фестивальной программы. Аудитория — более 500 человек.</p>
+          <p><b>NIKE — JUST PARTY</b><br>Москва, Depot Moscow, 2022<br>Корпоративное мероприятие бренда с участием сотрудников компании, приглашённых гостей и инфлюенсеров. Около 400 человек.</p>
+          <p><b>FLACON — ОТКРЫТИЕ ЛЕТНЕГО СЕЗОНА</b><br>Москва, Flacon, 2023<br>DJ-сет в рамках дневной программы и вечерней afterparty. Общее количество гостей — более 600 человек.</p>
+          <p><b>ЧАСТНАЯ ВЕЧЕРИНКА КОМПАНИИ U24</b><br>Москва, клуб Treff8, 2024<br>Выступление на основном танцполе перед аудиторией более 300 человек. Сотрудничество с технической командой клуба.</p>
+          <p><b>ФЕСТИВАЛЬ ЭЛЕКТРОННОЙ МУЗЫКИ «МОСТ»</b><br>Москва, 2024<br>Участие в лайн-апе второго дня фестиваля. Более 400 гостей.</p>
+          <div class="eyebrow" style="margin-top:22px"><span>ДОСТИЖЕНИЯ И СОТРУДНИЧЕСТВО</span></div>
+          <p>• Более 5 лет профессионального DJ-опыта.<br>• NDIGO MUZ TOUR 6.0.<br>• BLCK KATANA PROJECT<br>• Only Girls Party — TAU.<br>• Сотрудничество с брендами и проектами: Symbiont Records, Opera, ARRÈ, TREFF8, FLACON, Megapolis 89.5 FM, Nike.</p>
+          <div class="eyebrow" style="margin-top:22px"><span>АРТИСТИЧЕСКАЯ ИДЕНТИЧНОСТЬ</span></div>
+          <p>Собственное звучание. Узнаваемый музыкальный почерк. Творческая свобода.</p>
+          <div class="eyebrow" style="margin-top:22px"><span>СЛУШАТЬ И СЛЕДИТЬ</span></div>
+          <p>Яндекс Музыка: <a href="https://music.yandex.ru/artist/24532869" target="_blank" rel="noopener">https://music.yandex.ru/artist/24532869</a><br>Instagram: <a href="https://www.instagram.com/dj_katanawins/" target="_blank" rel="noopener">https://www.instagram.com/dj_katanawins/</a></p>
         </div>
       </div></div>
     </section>
 
-    <section class="panel p-music" data-panel="music" aria-label="Миксы">
+    <section class="panel p-music" data-panel="music" aria-label="Музыка">
       <div class="mbody">
         <div class="pl" id="pl">
-          <div class="pl-stage">
-            
-          </div>
+          <div class="seg" id="musSeg" role="tablist" aria-label="Музыка"><i class="seg-th" aria-hidden="true"></i><button role="tab" aria-selected="true" class="on" data-mode="mix">Миксы</button><button role="tab" aria-selected="false" data-mode="orig">Оригинальные треки</button></div>
+          <div class="pl-stage"></div>
           <div class="pl-info" id="plInfo">
-            <div class="row"><span id="iNo"></span><span class="eq"><i></i><i></i><i></i><i></i></span><span class="len" id="iLen"></span></div>
-            <div class="ttl" id="iTtl"></div>
-            <p class="desc" id="iDesc"></p>
-            <div class="ctl">
-              <button data-act="prev" aria-label="Предыдущий"><svg viewBox="0 0 24 24"><path d="M11 6v12L2 12zM21 6v12l-9-6z"/></svg></button>
-              <button data-act="play" class="pp" id="ppBtn" aria-label="Play"></button>
-              <button data-act="next" aria-label="Следующий"><svg viewBox="0 0 24 24"><path d="M13 6v12l9-6zM3 6v12l9-6z"/></svg></button>
-              <span class="t" id="ctT"></span>
-              <div class="prog" id="ctProg"><i id="ctBar"></i></div>
-              <a class="lnk" id="iLnk" href="#" target="_blank" rel="noopener">слушать →</a>
+            <div class="pl-now" id="plNow">
+              <div class="row"><span id="iNo"></span><span class="eq"><i></i><i></i><i></i><i></i></span><span class="len" id="iLen"></span></div>
+              <div class="ttl" id="iTtl"></div>
+              <p class="desc" id="iDesc"></p>
+              <div class="ctl">
+                <button data-act="prev" aria-label="Предыдущий"><svg viewBox="0 0 24 24"><path d="M11 6v12L2 12zM21 6v12l-9-6z"/></svg></button>
+                <button data-act="play" class="pp" id="ppBtn" aria-label="Play"></button>
+                <button data-act="next" aria-label="Следующий"><svg viewBox="0 0 24 24"><path d="M13 6v12l9-6zM3 6v12l9-6z"/></svg></button>
+                <span class="t" id="ctT"></span>
+                <div class="prog" id="ctProg"><i id="ctBar"></i></div>
+                <a class="lnk" id="iLnk" href="#" target="_blank" rel="noopener">слушать →</a>
+              </div>
+            </div>
+            <div class="ym" id="ym" hidden>
+              <div class="eyebrow"><span>Слушать на <b>Яндекс Музыке</b></span></div>
+              <div class="ym-list" id="ymList"></div>
+              <a class="ym-artist" id="ymArtist" href="https://music.yandex.ru/artist/24532869" target="_blank" rel="noopener">KTNWINS на Яндекс Музыке <b>→</b></a>
             </div>
           </div>
         </div>
@@ -141,36 +166,37 @@
 
     <section class="panel p-video" data-panel="video" aria-label="Видео">
       <div class="mbody">
-        <div class="eyebrow"><span><b>03</b> — Video</span><span>live &amp; backstage</span></div>
-        <div class="vgrid" id="vgrid"></div>
-        <div class="vbig" id="vbig"><img id="vbImg" alt=""><button class="vplay" id="vplay" aria-label="Смотреть"></button>
-          <div class="vcap"><b id="vbTitle"></b><span>видео скоро ♡</span></div>
-          <button class="vclose" id="vclose" aria-label="Свернуть">✕ свернуть</button></div>
-      </div>
-    </section>
-
-    <section class="panel p-dates" data-panel="dates" aria-label="Даты">
-      <div class="mbody">
-        <div class="eyebrow"><span><b>05</b> — Dates</span><span>one night only</span></div>
-        <h2>ONE NIGHT <span class="o">ONLY</span></h2>
-        <div class="dates">
-          <a class="date" href="#"><div class="d">13.06<small>2026 · СБ</small></div><div class="v">CLUB NAME<small>Doors 23:00</small></div><div class="c">Moscow</div><div class="stub">билеты</div></a>
-          <a class="date" href="#"><div class="d">27.06<small>2026 · СБ</small></div><div class="v">OPEN AIR<small>Sunset set</small></div><div class="c">St. Petersburg</div><div class="stub">билеты</div></a>
-          <a class="date past" href="#"><div class="d">18.04<small>2026</small></div><div class="v">CLUB NAME<small>Closing set</small></div><div class="c">Moscow</div><div class="stub">прошло</div></a>
+        <div class="seg" id="vidSeg" role="tablist" aria-label="Видео"><i class="seg-th" aria-hidden="true"></i><button role="tab" aria-selected="true" class="on" data-mode="video">Видео</button><button role="tab" aria-selected="false" data-mode="cuts">Cuts</button></div>
+        <div class="eyebrow"><span><b>03</b> — <span id="vEb1">Video</span></span><span id="vEb2">live &amp; backstage</span></div>
+        <div class="vviews">
+          <div class="vgrid vfeed" id="vfeed"></div>
+          <div class="cuts" id="cuts" hidden></div>
         </div>
       </div>
     </section>
 
+
     <section class="panel p-rider" data-panel="rider" aria-label="Райдер">
       <div class="mbody">
-        <div class="eyebrow"><span><b>06</b> — Tech rider</span><span>что нужно для сета</span></div>
+        <div class="eyebrow"><span><b>05</b> — Tech rider</span><span>что нужно для сета</span></div>
         <div class="rider">
-          <div><h2>TECH<br><span class="o">RIDER</span></h2><p>Если чего-то нет — напишите, найдём вариант. Главное — нормальный мониторинг и чистый звук.</p></div>
-          <div>
+          <div><h2>TECH<br><span class="o">RIDER</span></h2><p>Главное — нормальный мониторинг и чистый звук.</p></div>
+          <div class="r-cols">
+            <div>
             <h3>Оборудование</h3>
-            <ul><li><span>2× Pioneer CDJ-3000</span><span>link / LAN</span></li><li><span>Pioneer DJM-900NXS2 / V10</span><span>микшер</span></li><li><span>2× мониторы у пульта</span><span>отдельный контроль</span></li><li><span>Стол на уровне пояса</span><span>устойчивый</span></li></ul>
-            <h3 style="margin-top:22px">Гостеприимство</h3>
-            <ul><li><span>Вода, лёд</span><span>на пульте</span></li><li><span>+2 гостя</span><span>в списке</span></li></ul>
+            <h4>Предпочтительный сетап</h4>
+            <ul><li><span>2 × Pioneer CDJ-3000</span></li><li><span>1 × Pioneer DJM-900NXS2 / DJM-A9 / DJM-V10</span></li><li><span>2 × профессиональных монитора возле DJ-пульта</span></li><li><span>Устойчивая DJ-стойка на уровне пояса</span></li><li><span>Стабильное электропитание</span></li></ul>
+            <h4>Совместимость</h4>
+            <p class="r-note">Работаю на большинстве профессиональных DJ-систем и микшеров. Не привязана исключительно к конкретной модели оборудования. Альтернативный сетап можно согласовать заранее.</p>
+            <p class="r-note r-warn">Оборудование должно быть исправным, подключённым и проверенным до начала выступления.</p>
+            </div>
+            <div>
+            <h3>Гостеприимство</h3>
+            <h4>На площадке</h4>
+            <ul><li><span>Питьевая вода без газа</span></li><li><span>Coca-Cola Black / Zero</span></li><li><span>Протеиновый йогурт</span></li><li><span>Ассорти закусок (снэки, фрукты, лёгкие закуски)</span></li><li><span>Лёд</span></li></ul>
+            <h4>Гостевой список</h4>
+            <ul><li><span>4 гостевых прохода за кулисы (Backstage / Guest List)</span></li></ul>
+            </div>
           </div>
         </div>
       </div>
@@ -178,12 +204,12 @@
 
     <section class="panel p-booking" data-panel="booking" aria-label="Букинг">
       <div class="mbody">
-        <div class="eyebrow"><span><b>07</b> — Booking</span><span>worldwide</span></div>
+        <div class="eyebrow"><span><b>06</b> — Booking</span><span>worldwide</span></div>
         <h2>LET'S MAKE<br><span class="o">A NIGHT</span></h2>
         <div class="contacts">
-          <a href="mailto:booking@ktnwins.com"><small>Букинг</small><b>booking@ktnwins.com</b></a>
+          <a href="mailto:ktnwns19@gmail.com"><small>Букинг</small><b>ktnwns19@gmail.com</b></a>
           <a href="https://t.me/ktnwins" target="_blank" rel="noopener"><small>Telegram</small><b>@ktnwins</b></a>
-          <a href="https://instagram.com/ktnwins" target="_blank" rel="noopener"><small>Instagram</small><b>@ktnwins</b></a>
+          <a href="https://www.instagram.com/dj_katanawins/" target="_blank" rel="noopener"><small>Instagram</small><b>@dj_katanawins</b></a>
         </div>
         <div class="book-foot"><span class="scrip">music · people · places ♡</span><div class="sign" aria-hidden="true"><i></i></div></div>
       </div>
@@ -192,15 +218,20 @@
   </main>
 
   <!-- ОКНА -->
-  
+  <div class="vmodal" id="vmodal" hidden role="dialog" aria-modal="true" aria-label="Видео">
+    <div class="vm-back" data-vm-close></div>
+    <div class="vm-box"><button class="vm-close" data-vm-close aria-label="Закрыть">×</button><div class="vm-body" id="vmBody"></div></div>
+  </div>
 </div>
 
-<script src="js/vendor/gsap.min.js?v=1945"></script>
-<script src="js/photos.js?v=1945"></script>
-<script src="js/tracks.js?v=1945"></script>
-<script src="js/videos.js?v=1945"></script>
-<script src="js/sound.js?v=1945"></script>
-<script src="js/intro.js?v=1945"></script>
-<script src="js/site.js?v=1945"></script>
+<script src="js/vendor/gsap.min.js?v=0712b"></script>
+<script src="js/photos.js?v=0712b"></script>
+<script src="js/tracks.js?v=0712b"></script>
+<script src="js/originals-files.js?v=0712b"></script>
+<script src="js/videos.js?v=0712b"></script>
+<script src="js/cuts.js?v=0712b"></script>
+<script src="js/sound.js?v=0712b"></script>
+<script src="js/intro.js?v=0712b"></script>
+<script src="js/site.js?v=0712b"></script>
 </body>
 </html>
